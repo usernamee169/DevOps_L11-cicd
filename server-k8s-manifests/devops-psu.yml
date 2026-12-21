@@ -21,7 +21,7 @@ spec:
       containers:
       - name: devops-psu-server
         image: sergeeva78ss/lab11:latest
-        imagePullPolicy: IfNotPresent
+        imagePullPolicy: Always
         ports:
         - containerPort: 8000
 ---
